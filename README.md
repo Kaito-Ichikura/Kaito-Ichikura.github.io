@@ -21,7 +21,7 @@ I am a Ph.D. candidate in the Department of System Information Sciences, Graduat
 
 ### Conference Proceedings
 
-1. **Kaito Ichikura**, "Arithmetical Characterizations of Two Intuitionistic Logical Principles," *Electronic Proceedings in Theoretical Computer Science (EPTCS)*, 455:21–31, 2026. [[DOI](https://doi.org/10.4204/EPTCS.455.3)] [[PDF](./papers/ichikura2026_eptcs.pdf)]
+1. **Kaito Ichikura**, "Arithmetical Characterizations of Two Intuitionistic Logical Principles," *Electronic Proceedings in Theoretical Computer Science (EPTCS)*, 455:21–31, 2026. [[DOI](https://doi.org/10.4204/EPTCS.455.3)] [[PDF](./papers/ichikura2026_eptcs.pdf)] [[Errata](./papers/ichikura2026_eptcs_errata.pdf)]
 
 ---
 
